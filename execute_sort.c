@@ -6,7 +6,7 @@
 /*   By: koito <koito@student.42tokyo.jp>           +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/12/15 19:54:54 by koito             #+#    #+#             */
-/*   Updated: 2025/12/15 22:46:30 by koito            ###   ########.fr       */
+/*   Updated: 2026/07/15 21:38:45 by koito            ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -76,7 +76,7 @@ void	execute_sort(t_stacks *stacks)
 	if (ascending_order_check(&stacks->a_stacks))
 		return ;
 	else if (stacks->a_stacks.size == 2)
-		sa_ps(stacks);
+		sort_2(stacks);
 	else if (stacks->a_stacks.size == 3)
 		sort_3(stacks);
 	else if (stacks->a_stacks.size == 4)
